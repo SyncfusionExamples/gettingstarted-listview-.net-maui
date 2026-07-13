@@ -13,9 +13,10 @@ namespace ListViewMaui
 
         #region Constructor
 
-        public BookInfo()
+        public BookInfo(string bookName, string bookDesc)
         {
-
+            this.bookName = bookName;
+            this.bookDesc = bookDesc;
         }
 
         #endregion
@@ -46,7 +47,7 @@ namespace ListViewMaui
 
         #region Interface Member
 
-        public event PropertyChangedEventHandler PropertyChanged;
+        public event PropertyChangedEventHandler? PropertyChanged;
 
         public void OnPropertyChanged(string name)
         {
