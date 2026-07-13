@@ -6,23 +6,24 @@ namespace ListViewMaui
     {
         #region Fields
 
-        private string? bookName;
-        private string? bookDesc;
+        private string bookName;
+        private string bookDesc;
 
         #endregion
 
         #region Constructor
 
-        public BookInfo()
+        public BookInfo(string bookName, string bookDesc)
         {
-
+            this.bookName = bookName;
+            this.bookDesc = bookDesc;
         }
 
         #endregion
 
         #region Properties
 
-        public string? BookName
+        public string BookName
         {
             get { return bookName; }
             set
@@ -32,7 +33,7 @@ namespace ListViewMaui
             }
         }
 
-        public string? BookDescription
+        public string BookDescription
         {
             get { return bookDesc; }
             set
