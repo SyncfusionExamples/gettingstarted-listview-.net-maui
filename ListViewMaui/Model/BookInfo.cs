@@ -6,8 +6,8 @@ namespace ListViewMaui
     {
         #region Fields
 
-        private string bookName;
-        private string bookDesc;
+        private string? bookName;
+        private string? bookDesc;
 
         #endregion
 
@@ -22,7 +22,7 @@ namespace ListViewMaui
 
         #region Properties
 
-        public string BookName
+        public string? BookName
         {
             get { return bookName; }
             set
@@ -32,7 +32,7 @@ namespace ListViewMaui
             }
         }
 
-        public string BookDescription
+        public string? BookDescription
         {
             get { return bookDesc; }
             set
@@ -46,7 +46,7 @@ namespace ListViewMaui
 
         #region Interface Member
 
-        public event PropertyChangedEventHandler PropertyChanged;
+        public event PropertyChangedEventHandler? PropertyChanged;
 
         public void OnPropertyChanged(string name)
         {

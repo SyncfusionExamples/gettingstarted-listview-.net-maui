@@ -4,14 +4,16 @@ namespace ListViewMaui
 {
     public class BookInfoRepository
     {
-        private ObservableCollection<BookInfo> bookInfo;
+        private ObservableCollection<BookInfo>? bookInfo;
+
         #region Properties
 
-        public ObservableCollection<BookInfo> BookInfo
+        public ObservableCollection<BookInfo>? BookInfo
         {
             get { return bookInfo; }
             set { this.bookInfo = value; }
         }
+
         #endregion
 
         #region Constructor
@@ -20,6 +22,7 @@ namespace ListViewMaui
         {
             GenerateBookInfo();
         }
+
         #endregion
 
         #region Properties
